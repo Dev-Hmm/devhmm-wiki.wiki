@@ -4,7 +4,7 @@
 ```
 # nginx
 ```
-
+/etc/nginx/conf.d
 ```
 # ssh
 ```
