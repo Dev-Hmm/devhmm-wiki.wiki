@@ -1,7 +1,9 @@
 # Access to Lightsail
+* download private key
+* configure xshell
 
 # Access to Git
-* Add public key into Github
+* add public key into Github
 * ssh_config
 ```
 # lightsail_path: /etc/ssh/ssh_config
