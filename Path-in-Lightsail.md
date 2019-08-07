@@ -5,7 +5,7 @@
 # nginx
 ```
 /etc/nginx/conf.d/
-/var/log/nginx/
+/var/log/nginx/html/
 /usr/share/nginx/
 ```
 # ssh
