@@ -1,9 +1,11 @@
 * key-gen
 * pirvate vs public
 * ssh_config
+```
 Host github.com
         User git
         IdentityFile ~/.ssh/id_rsa
+```
 * [Testing-your-ssh-connection](https://help.github.com/en/articles/testing-your-ssh-connection)
 ```
 [centos@XXXX ~]$ ssh -T git@github.com
