@@ -1,6 +1,7 @@
 # Access to Lightsail
 
 # Access to Git
+* Add public key into Github
 * ssh_config
 ```
 # lightsail_path: /etc/ssh/ssh_config
