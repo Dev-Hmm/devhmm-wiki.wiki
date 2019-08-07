@@ -2,6 +2,8 @@
 * pirvate vs public
 * ssh_config
 ```
+# lightsail_path: /etc/ssh/ssh_config
+
 Host github.com
         User git
         IdentityFile ~/.ssh/id_rsa
