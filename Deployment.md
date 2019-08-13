@@ -1,3 +1,33 @@
 # pm2
+```
+pm2 start .\ecosystem.config.js
+pm2 stop mrstock
+pm2 delete mrstock
+
+pm2 monit
+```
+```
+# ecosystem.config.js
+module.exports = {
+  apps : [
+    {
+      name      : 'mrstock',
+      script    : 'C:/Program Files (x86)/Yarn/bin/yarn.js',
+      args      : 'start:server',
+      env: {
+        NODE_ENV: "development",
+      },
+      env_production : {
+        NODE_ENV: 'production'
+      }
+    },
+  ]
+};
+```
+
+http://pm2.keymetrics.io/docs/usage/application-declaration/
+
+https://fkkmemi.github.io/nemv/nemv-035-pm2-deploy/
+
 
 # React-Create-App (RCA) build
