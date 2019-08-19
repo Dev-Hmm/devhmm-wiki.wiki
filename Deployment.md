@@ -1,7 +1,8 @@
 # pm2
 ```
 pm2 start .\ecosystem.config.js
-pm2 start .\ecosystem.config.js --env <env_>
+pm2 start .\ecosystem.config.js --env production
+ㄴ--env <env_>
 
 pm2 restart mrstock
 pm2 stop mrstock
@@ -29,6 +30,8 @@ module.exports = {
   ]
 };
 ```
+
+
 
 http://pm2.keymetrics.io/docs/usage/application-declaration/
 
