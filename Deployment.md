@@ -1,8 +1,13 @@
 # pm2
 ```
 pm2 start .\ecosystem.config.js
+pm2 start .\ecosystem.config.js --env <env_>
+
+pm2 restart mrstock
 pm2 stop mrstock
 pm2 delete mrstock
+
+pm2 kill
 
 pm2 monit
 ```
