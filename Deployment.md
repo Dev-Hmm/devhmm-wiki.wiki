@@ -1,4 +1,6 @@
 # pm2
+https://stackoverflow.com/questions/45887206/using-pm2-to-do-yarn-start-gives-error-while-npm-start-works-fine
+
 ```
 pm2 start ecosystem.config.js
 pm2 start ecosystem.config.js --env production
