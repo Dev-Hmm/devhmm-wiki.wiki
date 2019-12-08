@@ -11,4 +11,4 @@ yum install jenkins
 ```
 
 # Jenkins 삭제
-https://m.blog.naver.com/slimcdp/221120673434
+https://medium.com/fusionqa/how-to-run-jenkins-using-the-root-user-in-linux-centos-79d96749ca5a
