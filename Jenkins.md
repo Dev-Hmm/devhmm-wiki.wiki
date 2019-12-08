@@ -17,19 +17,16 @@ https://m.blog.naver.com/hip77/221361308025
 ```
 # service jenkins stop
 
-# /etc/init.d/jenkins stop
-/etc/rc.d/init.d/jenkins
+$ /etc/init.d/jenkins stop
+$ /etc/rc.d/init.d/jenkins
 
--Jenkins Uninstall
-# yum remove jenkins
+# Jenkins Uninstall
+$ yum remove jenkins
 
-
--Jenkins 제거
-# rm /etc/init.d/jenkins
-
-# rm -rf /var/lib/jenkins
-
-# rm /etc/yum.repos.d/jenkins.repo
+# Jenkins configuration 제거
+$ rm /etc/init.d/jenkins
+$ rm -rf /var/lib/jenkins
+$ rm /etc/yum.repos.d/jenkins.repo
 
 find . -name 'jenkins*'
 ```
