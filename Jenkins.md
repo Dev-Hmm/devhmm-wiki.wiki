@@ -19,7 +19,6 @@ https://medium.com/fusionqa/how-to-run-jenkins-using-the-root-user-in-linux-cent
 https://m.blog.naver.com/hip77/221361308025
 ```
 # service jenkins stop
-
 sudo /etc/init.d/jenkins stop
 sudo /etc/rc.d/init.d/jenkins
 
