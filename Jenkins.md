@@ -13,4 +13,4 @@ yum install jenkins
 https://medium.com/fusionqa/how-to-run-jenkins-using-the-root-user-in-linux-centos-79d96749ca5a
 
 # Jenkins 삭제
-https://medium.com/fusionqa/how-to-run-jenkins-using-the-root-user-in-linux-centos-79d96749ca5a
+https://m.blog.naver.com/hip77/221361308025
