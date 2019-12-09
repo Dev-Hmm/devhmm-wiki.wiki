@@ -20,7 +20,7 @@ https://m.blog.naver.com/hip77/221361308025
 ```
 # service jenkins stop
 sudo /etc/init.d/jenkins stop
-sudo /etc/rc.d/init.d/jenkins
+sudo /etc/rc.d/init.d/jenkins stop
 
 # Jenkins Uninstall
 sudo yum remove jenkins
