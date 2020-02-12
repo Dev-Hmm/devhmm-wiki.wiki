@@ -9,5 +9,5 @@ https://yarnpkg.com/en/docs/install#centos-stable
 
 Pm2
 
-CRA - 메모리 부족으로 인한 빌드 실패
+CRA (create react application) - 메모리 부족으로 인한 빌드 실패
 https://medium.com/@yerikim/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-cra-build-fail-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0-acdfdb4f8c49
