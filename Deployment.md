@@ -39,6 +39,3 @@ module.exports = {
 http://pm2.keymetrics.io/docs/usage/application-declaration/
 
 https://fkkmemi.github.io/nemv/nemv-035-pm2-deploy/
-
-
-# React-Create-App (RCA) build
